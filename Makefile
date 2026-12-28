@@ -15,11 +15,6 @@ $(NAME) : $(ARCHIVE)
 $(ARCHIVE) : $(OBJS)
 	$(MAKE_LIB) $(ARCHIVE) $^
 
-%.o : %.c 
-	$(CC) $(CFLAGS) -c $< -o $@ 
-
-bonus : 
-	cd ../checker && make
 	
 clean :
 	rm -f $(OBJS) $(ARCHIVE)
